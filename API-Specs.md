@@ -1,4 +1,4 @@
-## GET /api/pipelines
+## GET `/api/pipelines`
 
 Returns:
 
@@ -14,9 +14,9 @@ Returns:
 }
 ```
 
-## POST /api/pipelines/1/run
+## POST `/api/pipelines/1/run`
 
-Body: { params: {..} } (no need for params at first)
+Body: `{ params: {..} }` (no need for params at first)
 
 Returns:
 
@@ -36,7 +36,7 @@ Returns:
 status: (string) ("success", "error", "pending")
 ```
 
-## GET /api/pipelines/1/log/{task-id} (returns logs and status)
+## GET `/api/pipelines/1/log/{task-id}` (returns logs and status)
 
 UI can poll this endpoint. We can improve this into websocket later
 
