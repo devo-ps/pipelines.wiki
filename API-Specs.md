@@ -45,3 +45,35 @@ Returns:
 ```
 log: (string) (this can be very multiline long)
 ```
+## GET `/api/pipelines/1/triggers`
+Get webhook information
+
+Returns:
+
+```
+{
+  "triggers": [
+    {
+      "webhook_id": "ed6c37be-c434-49d6-ac7e-5845034337ca",
+      "type": "github",
+      "name": "gh-webhook"
+    },
+    {
+      "webhook_id": "793d3a96-9a5c-4c39-9118-b29b450f2d31",
+      "type": "slack",
+      "name": "slack-webhook"
+    }
+  ]
+}
+```
+## POST `/api/webhook/:webhook_id`
+Run corrsponding pipeline 
+
+Returns:
+
+```
+{
+  task_id: (string)
+}
+```
+
