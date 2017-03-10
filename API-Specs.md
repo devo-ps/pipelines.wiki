@@ -1,3 +1,5 @@
+# This page is DEPRECATED. Needs to be updated to latest API spec.
+
 ## GET `/api/pipelines`
 
 Returns:
