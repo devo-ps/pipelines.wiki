@@ -1,3 +1,6 @@
+
+__NOTE: The code for this feature is in `feature-slackbot` branch PR #84__
+
 # Feature description
 
 Pipelines can be triggered using Slack slash commands. The parameters in the command are passed to your pipelines as `vars`. All pipelines in your server share the same slackbot URL.
