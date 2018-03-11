@@ -2,9 +2,9 @@
 
 Pipelines can be triggered using Slack slash commands. The parameters in the command are passed to your pipelines as `vars`. All pipelines in your server share the same slackbot URL.
 
-Currently you have to restart pipelines server if you add new pipelines
+Currently, you have to restart pipelines server if you add new pipelines
 
-Currently there is no UI to expose the full slackbot URL that you have to configure in Slack. You can see the code from GET /triggers (using network explorer for example) or checking the `.pipeline-store.json` file.
+Currently, there is no UI to expose the full slackbot URL that you have to configure in Slack. You can see the code from GET /triggers (using network explorer for example) or bychecking the `.pipeline-store.json` file.
 
 # Enabling slackbot for your pipelines
 
@@ -30,11 +30,11 @@ Notes:
 
 __Get the slackbot code__
 
-Open pipelines on the webhook tab and open network explorer in chrome. See the slackbot part of the GET /triggers call. Take a note of the uuid you see there, you need it in the next step. Note this code is same for all pipelines in the workspace.
+Open pipelines on the webhook tab and open network explorer in chrome. See the slackbot part of the GET /triggers call. Take a note of the UUID you see there, you need it in the next step. Note this code is same for all pipelines in the workspace.
 
 __Configure slack__
 
-Go to the slash commands seciton in your Slack admin UI: https://xyz.slack.com/apps/A0F82E8CA-slash-commands?page=1 (replace `xyz` with your org name). Or navigate through Configure Apps > Custom integrations > Slash commands. 
+Go to the slash commands section in your Slack admin UI: https://xyz.slack.com/apps/A0F82E8CA-slash-commands?page=1 (replace `xyz` with your org name). Or navigate through Configure Apps > Custom integrations > Slash commands. 
 
 Steps:
 - Click Add Configuration`
