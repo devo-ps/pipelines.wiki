@@ -9,6 +9,8 @@ Currently, you have to restart pipelines server if you add new pipelines
 
 Currently, there is no UI to expose the full slackbot URL that you have to configure in Slack. You can see the code from GET /triggers (using network explorer for example) or bychecking the `.pipeline-store.json` file.
 
+The command arguments can be accessed in your pipeline definition either directly at root level like `{{ command }}` or under `webhook_content` like `{{ webhook_content.command }}`.
+
 # Enabling slackbot for your pipelines
 
 __Update your pipeline definition__
