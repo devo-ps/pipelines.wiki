@@ -17,17 +17,14 @@ __Update your pipeline definition__
 
 Add slackbot plugin to your pipeline you need to enable the plugin and configure the command you use and the arguments:
 ```yaml
-vars:
-  slackbot:
+triggers:
+  - type: slackbot
     command: 'deploy'
     arguments:
       - command
       - component
       - environment
       - version
-
-plugins:
- - slackbot
 ```
 Notes:
 - Command: This is the first word in the slack message that will tell pipelines what pipeline to run. For example in case of `/pipelines-test deploy api` the `deploy` would be the command.
